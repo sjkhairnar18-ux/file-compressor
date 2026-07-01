@@ -1,0 +1,10 @@
+The quick brown fox jumps over the lazy dog.
+Huffman coding is a greedy algorithm that assigns variable-length
+binary codes to input characters, with lengths based on the
+frequencies of the corresponding characters. The most frequent
+character gets the smallest code, and the least frequent character
+gets the largest code. This project implements Huffman coding from
+scratch in C++, including a priority-queue-driven binary tree,
+bit-level encoding and decoding, and a custom binary serialization
+format for the tree itself so a compressed file can be decompressed
+without needing to ship a separate codebook.
